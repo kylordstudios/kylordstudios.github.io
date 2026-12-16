@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case studies | Kylord Studios</title>
+<meta name="claude:search" content="A personal portfolio site for an independent security researcher. Visitors read case studies, a list of public open-source and standards contributions with their status, and the research method. It opens on a dark band with a glowing engraved guilloche seal, like a certificate or banknote, followed by bold bands of teal and violet.">
+<meta name="description" content="Three security research case studies with their status and where the evidence stops.">
+<meta name="theme-color" content="#141838">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Public+Sans:wght@400;600;700&family=Schibsted+Grotesk:wght@700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i aria-hidden="true">KS</i>Kylord Studios</a>
+    <nav aria-label="Main"><ul class="nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="case-studies.html" aria-current="page">Case studies</a></li>
+      <li><a href="method.html">Method</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="main">
+<section class="band dark page-band">
+  <div class="wrap">
+    <h1>Case studies</h1>
+    <p class="lede">Three pieces of work, each with the question, what I did and where it stands. Each one also says where the evidence stops, because that matters as much as the finding.</p>
+  </div>
+</section>
+<section class="case-head c1">
+  <div class="wrap">
+    <h2>Sigstore: how far does the evidence reach?</h2>
+    <dl class="case-meta"><div><dt>Area</dt><dd>Software supply chains</dd></div><div><dt>Status</dt><dd>Published, reproducible</dd></div><div><dt>Sources</dt><dd><a href="https://github.com/sigstore/root-signing/issues/1802#issuecomment-7758563444">Public analysis</a>, <a href="https://github.com/kylordstudios/sigstore-historical-root-verification/tree/e5a7512e6a641d9489e7d0cc22003373c12da25c">reproducible checks</a></dd></div></dl>
+  </div>
+</section>
+<section class="case-body c1">
+  <div class="wrap">
+    <div><h3>The question</h3><p>Sigstore&rsquo;s trust starts from signed TUF root metadata that has been rotated over time. What can an outsider actually verify about that history?</p></div>
+    <div><h3>What I did</h3><p>I verified all five signatures on the first Sigstore root against its embedded keys, then checked nine root rotations through version 10. I posted the analysis on root-signing issue #1802 and published the checks so anyone can rerun them.</p></div>
+    <div><h3>Where the evidence stops</h3><p>This establishes continuity from the selected starting point. Authenticating that starting point independently is a separate question, and this work doesn&rsquo;t answer it.</p></div>
+  </div>
+</section>
+<section class="case-head c3">
+  <div class="wrap">
+    <h2>Post-quantum migration: what does a handshake prove?</h2>
+    <dl class="case-meta"><div><dt>Area</dt><dd>Post-quantum migration</dd></div><div><dt>Status</dt><dd>Merged</dd></div><div><dt>Sources</dt><dd><a href="https://github.com/thomwiggers/isitpq.com/pull/273">isitpq.com #273</a>, <a href="https://github.com/OWASP/CheatSheetSeries/pull/3151">Cheat Sheet Series #3151</a></dd></div></dl>
+  </div>
+</section>
+<section class="case-body c3">
+  <div class="wrap">
+    <div><h3>The question</h3><p>A service can negotiate a hybrid post-quantum TLS connection and still depend on signatures that a quantum attacker could forge. Which layers does the handshake actually cover?</p></div>
+    <div><h3>What I did</h3><p>For Sign in with Google, I documented three layers separately: key exchange, certificate signatures and identity token signatures. My OWASP guidance extends the same review to signing roots, transparency logs and timestamps. Related merged work adds negative tests for excluded TLS groups and minimum RSA key sizes for passkeys and JWTs.</p></div>
+    <div><h3>Where the evidence stops</h3><p>A hybrid connection alone can&rsquo;t establish that all three layers resist quantum attacks. Each layer has to be checked on its own.</p></div>
+  </div>
+</section>
+<section class="case-head c2">
+  <div class="wrap">
+    <h2>CVEDeck: when version order decides who&rsquo;s vulnerable</h2>
+    <dl class="case-meta"><div><dt>Area</dt><dd>Vulnerability tooling</dd></div><div><dt>Status</dt><dd>Open patch, waiting on the maintainer</dd></div><div><dt>Source</dt><dd><a href="https://github.com/HACKER2025998/cvedeck/pull/1">Patch and verification notes</a></dd></div></dl>
+  </div>
+</section>
+<section class="case-body c2">
+  <div class="wrap">
+    <div><h3>The question</h3><p>OpenSSL 1.0.2a comes after 1.0.2. A tool that reverses that order can put a release on the wrong side of a vulnerability range.</p></div>
+    <div><h3>What I did</h3><p>As part of a staged, read-only audit of the open-source CVEDeck scanner, I proposed a product-specific Rust comparator for OpenSSL versions and seven regression tests.</p></div>
+    <div><h3>Where it stands</h3><p>The patch is open. It met my bar for contributing upstream, not for production use, and merging it is the maintainer&rsquo;s decision.</p></div>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Kylord Studios is the independent security research of Nicholas M. Kornoelje.</span>
+    <span class="links"><a href="https://github.com/kylordstudios">GitHub</a><a href="https://www.linkedin.com/in/nicholas-kornoelje-b75883443">LinkedIn</a><a href="https://orcid.org/0009-0002-8677-2310">ORCID</a><a href="mailto:nicholasmichaelcorp@gmail.com">Email</a><a href="games/">Kylord Studios games</a></span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work | Kylord Studios</title>
+<meta name="claude:search" content="A personal portfolio site for an independent security researcher. Visitors read case studies, a list of public open-source and standards contributions with their status, and the research method. It opens on a dark band with a glowing engraved guilloche seal, like a certificate or banknote, followed by bold bands of teal and violet.">
+<meta name="description" content="What Nick Kornoelje works on and the full-time security roles he is looking for.">
+<meta name="theme-color" content="#141838">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Public+Sans:wght@400;600;700&family=Schibsted+Grotesk:wght@700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i aria-hidden="true">KS</i>Kylord Studios</a>
+    <nav aria-label="Main"><ul class="nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html" aria-current="page">Work</a></li>
+      <li><a href="case-studies.html">Case studies</a></li>
+      <li><a href="method.html">Method</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="main">
+<section class="band dark page-band">
+  <div class="wrap">
+    <h1>What I do</h1>
+    <p class="lede">I&rsquo;m looking for a full-time role where verification is the job: application security, security research, software supply-chain security or standards work.</p>
+    <ul class="chips dark-chips" style="margin-top:2rem">
+      <li>Application security engineer</li><li>Security researcher</li><li>Software supply-chain security</li><li>Standards and assurance</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Focus areas</h2>
+    <div class="cols">
+      <div><h3>Software supply chains</h3><p>Checking signing roots, rotations and the documentation people rely on to verify them, including Sigstore&rsquo;s TUF root history and sigstore-go&rsquo;s stated prerequisites.</p></div>
+      <div><h3>Post-quantum migration</h3><p>Separating what a hybrid TLS handshake proves from what certificates, token signatures, signing roots, logs and timestamps still depend on.</p></div>
+      <div><h3>Cryptographic assurance</h3><p>Turning cryptographic requirements into things a tester can check: minimum key sizes for JWT and passkeys, and negative tests for excluded TLS groups.</p></div>
+      <div><h3>Vulnerability tooling</h3><p>Finding the ordering and comparison bugs that put a release on the wrong side of a vulnerability range, and fixing them with regression tests.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band white">
+  <div class="wrap">
+    <h2>Standards work</h2>
+    <ul class="plain-list">
+      <li>Author of <a href="https://datatracker.ietf.org/doc/draft-kornoelje-wia/">draft-kornoelje-wia</a>, an individual Internet-Draft on witnessed evidence for post-incident verification.</li>
+      <li>Reviewed mailbox receipt encoding and reconciliation on the IETF agentproto list (<a href="https://mailarchive.ietf.org/arch/msg/agentproto/ESS1trwmLGeCi70EbKadyquL4Us/">review</a>, <a href="https://mailarchive.ietf.org/arch/msg/agentproto/7UyIVhTiQWRhijSK7q9rAWHji8U/">author response</a>).</li>
+      <li>Examined rule digest binding in SCITT verdict records (<a href="https://mailarchive.ietf.org/arch/msg/scitt/j5S6uef6jQrxs8yCXDOHX-1BQ7c/">SCITT review</a>).</li>
+      <li>Drafted 12 review cases for the agentproto <a href="https://www.ietf.org/archive/id/draft-elekula-agentproto-linked-dialog-02.txt">linked-dialog proposal</a>. These are proposed outcomes, not yet submitted, and implementation testing is pending.</li>
+      <li>Assigned four OWASP Hunting mapping issues: <a href="https://github.com/OWASP/OWASP-Hunting/issues/375">cache poisoning</a>, <a href="https://github.com/OWASP/OWASP-Hunting/issues/392">log injection</a>, <a href="https://github.com/OWASP/OWASP-Hunting/issues/387">request smuggling</a> and <a href="https://github.com/OWASP/OWASP-Hunting/issues/391">LDAP injection</a>. All four are still open.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Background</h2>
+    <p>Before security, I spent eight years as a lead mitigation technician in insurance claims and restoration. That work runs on evidence: documenting conditions precisely enough that an adjuster who wasn&rsquo;t there can verify what happened.</p>
+    <p>I bring the same discipline to security research. A claim is only as good as the record behind it.</p>
+    <div class="callout"><p>R&eacute;sum&eacute; available on request at <a href="mailto:nicholasmichaelcorp@gmail.com">nicholasmichaelcorp@gmail.com</a>, or find me on <a href="https://www.linkedin.com/in/nicholas-kornoelje-b75883443">LinkedIn</a>.</p></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Kylord Studios is the independent security research of Nicholas M. Kornoelje.</span>
+    <span class="links"><a href="https://github.com/kylordstudios">GitHub</a><a href="https://www.linkedin.com/in/nicholas-kornoelje-b75883443">LinkedIn</a><a href="https://orcid.org/0009-0002-8677-2310">ORCID</a><a href="mailto:nicholasmichaelcorp@gmail.com">Email</a><a href="games/">Kylord Studios games</a></span>
+  </div>
+</footer>
+</body>
+</html>
