@@ -39,7 +39,7 @@ a:hover { text-decoration-thickness: 2px; }
 .site-head { position: sticky; top: 0; z-index: 10; background: rgba(20, 24, 56, .82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,.08); }
 .site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; padding-block: .9rem; flex-wrap: wrap; }
 .brand { display: inline-flex; align-items: center; gap: .6rem; font: 700 1.15rem var(--head); color: var(--white); text-decoration: none; letter-spacing: -.01em; }
-.brand i { width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center; font: normal .9rem var(--mark); color: var(--night); background: conic-gradient(from 20deg, var(--glow-teal), var(--glow-violet), var(--glow-magenta), var(--glow-teal)); }
+.brand img { width: 2rem; height: 2rem; border-radius: 50%; display: block; flex: none; object-fit: cover; object-position: center; background: var(--night); }
 .nav { display: flex; gap: .25rem; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; }
 .nav a { color: rgba(255,255,255,.72); text-decoration: none; font-size: .95rem; font-weight: 600; padding: .45rem .85rem; border-radius: 999px; }
 .nav a:hover { color: var(--white); background: rgba(255,255,255,.08); }
