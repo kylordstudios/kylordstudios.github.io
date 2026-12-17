@@ -41,7 +41,7 @@
     <ul class="tally">
       <li><b>7</b><span>merged pull requests</span></li>
       <li><b>3</b><span>open pull requests</span></li>
-      <li><b>23</b><span>contribution records</span></li>
+      <li><b>24</b><span>contribution records</span></li>
       <li><b>1</b><span>Internet-Draft</span></li>
     </ul>
   </div>
@@ -57,7 +57,28 @@
   </div>
 </section>
 
-<nav class="jump" aria-label="Sections"><div class="wrap scroll"><a href="#owasp">OWASP</a><a href="#ietf">IETF</a><a href="#supply-chain">Web standards and supply chain</a><a href="#vulnerability">Vulnerability research</a><a href="#assurance">Research assurance</a><a href="#competencies">Competencies</a></div></nav>
+<nav class="jump" aria-label="Sections"><div class="wrap scroll"><a href="#disclosure">Coordinated disclosure</a><a href="#owasp">OWASP</a><a href="#ietf">IETF</a><a href="#supply-chain">Web standards and supply chain</a><a href="#vulnerability">Vulnerability research</a><a href="#assurance">Research assurance</a><a href="#competencies">Competencies</a></div></nav>
+
+<section class="band white" id="disclosure" aria-labelledby="disclosure-title">
+  <div class="wrap">
+    <h2 id="disclosure-title">Security Research &amp; Coordinated Vulnerability Disclosure</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>Agentic Commerce Receipts: issuer-key authorization (GHSA-q3jx-5c8x-mwvf)<span class="status published">Advisory published, 17 Dec 2026</span></h3>
+        <p>In an independent evaluation of the IETF individual draft draft-romo-scitt-agentic-commerce-receipts-00, I found that its verification procedure chose a verification key by algorithm and key identifier from every key a Verifier trusts, without checking that the key belonged to the Issuer the receipt claims. A Verifier that trusted two Issuers would accept a receipt signed with one Issuer&rsquo;s keys that claimed to come from the other, and such a receipt could also disrupt the other Issuer&rsquo;s sequence state. The author rated the issue Moderate (CWE-347). Exploiting it requires control of the private keys of an Issuer the Verifier already trusts.</p>
+        <p>I reported it privately to the author on 12 December 2026. It was published in coordination with him on 17 December 2026 as GitHub security advisory GHSA-q3jx-5c8x-mwvf, which credits me as the researcher who found and privately reported it. No CVE identifier has been assigned.</p>
+        <ul class="sub">
+          <li><strong>Remediation</strong><p>Revision -01 binds Key Sets to the Issuer named in the receipt (Section 7.1, step 7 and Section 12.5). A key held only for another Issuer now gives <code>key_not_authorized_for_issuer</code>, and key validity is checked only against the claimed Issuer&rsquo;s Key Sets. The -00 reference verifiers accept vectors N16 to N20; the -01 verifiers reject them.</p></li>
+          <li><strong>Independent verification</strong><p>I built a verifier from the -01 text without using the reference implementations. Run against all 281 vectors of the pre-publication revision, it returned the expected six-part result for every one, including signature verification. With the -00 key-selection rule it accepts N16 to N20. The published set has 289 vectors, and the 13 added or regenerated afterwards have not yet been run through my verifier.</p></li>
+          <li><strong>Follow-up observations</strong><p>I also raised five specification and test-coverage observations on -01. The advisory records all five as resolved by the author. I have checked each resolution against the published text and vectors, but not yet by running my verifier.</p></li>
+          <li><strong>Formal recognition</strong><p>Named in the -01 Acknowledgments for the issuer-binding finding and for questions on sequence continuity, digest algorithm selection, reason-code precedence and archival signature renewal, which Sections 4.4, 4.2, 7.3 and 12.4 now answer. The Implementation Status appendix lists my independent verifier and its 281-vector result.</p></li>
+        </ul>
+        <p>This is researcher credit and acknowledgment, not authorship: the Internet-Draft, the advisory and the reference verifiers are John Romo Sanchez&rsquo;s (FractalAI). The reference, Rust, mutation and differential results in the draft are reported by the author, not established by me. The assessment, SCITT-ACR-001, was conducted under the Kylord Studios AEAS Charter, under the direction of Nicholas Michael Kornoelje, with AI-assisted implementation and verification.</p>
+        <ul class="links"><li><a href="https://github.com/johnInarti/fractalai-lab/security/advisories/GHSA-q3jx-5c8x-mwvf">Security advisory GHSA-q3jx-5c8x-mwvf</a></li><li><a href="https://datatracker.ietf.org/doc/draft-romo-scitt-agentic-commerce-receipts/01/">draft-romo-scitt-agentic-commerce-receipts-01</a></li><li><a href="https://github.com/johnInarti/fractalai-lab/commit/e4025889a5579523c85b39fa6b7ad41e2e182a08">Remediation commit</a></li><li><a href="https://github.com/johnInarti/fractalai-lab/tree/a1c96349b45cba697a72001b6d1256f19dc6288f/estandar/acr/vectors">Published test vectors</a></li><li><a href="https://github.com/johnInarti/fractalai-lab/blob/a1c96349b45cba697a72001b6d1256f19dc6288f/estandar/acr/VERIFIERS.md">VERIFIERS.md</a></li></ul>
+      </article>
+    </div>
+  </div>
+</section>
 
 <section class="band" id="owasp">
   <div class="wrap">
