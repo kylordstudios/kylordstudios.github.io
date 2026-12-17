@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Complete works | Kylord Studios</title>
+<meta name="claude:search" content="A personal portfolio site for an independent security researcher. Visitors read case studies, a list of public open-source and standards contributions with their status, and the research method. It opens on a dark band with a glowing engraved guilloche seal, like a certificate or banknote, followed by bold bands of teal and violet.">
+<meta name="description" content="Every public security contribution by Nicholas M. Kornoelje, with links to the records: OWASP, IETF, Sigstore, WICG, Chainguard, isitpq.com and CVEDeck.">
+<meta name="theme-color" content="#141838">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Public+Sans:wght@400;600;700&family=Schibsted+Grotesk:wght@700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i aria-hidden="true">KS</i>Kylord Studios</a>
+    <nav aria-label="Main"><ul class="nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="complete-works.html" aria-current="page">Complete works</a></li>
+      <li><a href="case-studies.html">Case studies</a></li>
+      <li><a href="method.html">Method</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main id="main">
+<section class="band dark page-band">
+  <div class="wrap">
+    <h1>Complete works</h1>
+    <p class="lede">Every public contribution, with a link to the record. Statuses are as of 17 December 2026. Organization names identify where the work was contributed and don&rsquo;t imply employment, affiliation or official representation.</p>
+  </div>
+</section>
+
+<section class="band teal tight">
+  <div class="wrap">
+    <ul class="tally">
+      <li><b>7</b><span>merged pull requests</span></li>
+      <li><b>1</b><span>draft pull request</span></li>
+      <li><b>21</b><span>contribution records</span></li>
+      <li><b>1</b><span>Internet-Draft</span></li>
+    </ul>
+  </div>
+</section>
+
+<nav class="jump" aria-label="Sections"><div class="wrap scroll"><a href="#owasp">OWASP</a><a href="#ietf">IETF</a><a href="#supply-chain">Web standards and supply chain</a><a href="#vulnerability">Vulnerability research</a><a href="#assurance">Research assurance</a><a href="#competencies">Competencies</a></div></nav>
+
+<section class="band" id="owasp">
+  <div class="wrap">
+    <h2>OWASP</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>Post-quantum cryptography migration initiative<span class="status merged">4 PRs merged</span></h3>
+        <p>Technical research, standards-based guidance and four merged pull requests for OWASP&rsquo;s coordinated post-quantum migration across the Cheat Sheet Series.</p>
+        <ul class="sub"><li><a href="https://github.com/OWASP/CheatSheetSeries/pull/3151">Software supply chain security, PR #3151</a><span class="status merged">Merged</span><p>Migration extends beyond publisher signing keys to the whole verification chain: certificate issuance, transparency logs, timestamping, trust-root distribution and provider-controlled dependencies.</p></li><li><a href="https://github.com/OWASP/CheatSheetSeries/pull/3174">Passkey security, PR #3174</a><span class="status merged">Merged</span><p>A minimum 2048-bit RSA modulus for RS256 WebAuthn credentials, supported by NIST FIPS 186-5 and RFC 8812.</p></li><li><a href="https://github.com/OWASP/CheatSheetSeries/pull/3177">Transport Layer Security, PR #3177</a><span class="status merged">Merged</span><p>Negative conformance testing: negotiating permitted groups doesn&rsquo;t show that excluded groups are rejected. References RFC 9846.</p></li><li><a href="https://github.com/OWASP/CheatSheetSeries/pull/3196">JSON Web Token security, PR #3196</a><span class="status merged">Merged</span><p>Minimum 2048-bit RSA modulus for RSA-based JWT signature algorithms, supported by RFC 7518 and NIST FIPS 186-5.</p></li></ul>
+        <ul class="links"><li><a href="https://github.com/OWASP/CheatSheetSeries/issues/3111">Central initiative, issue #3111</a></li></ul>
+      </article><article class="work-item">
+        <h3>SSH security and implementation verification<span class="status ack">Maintainer acknowledged</span></h3>
+        <p>OpenSSH source and release analysis separating standardized mechanisms from released capabilities: released versus unreleased hybrid post-quantum key exchange, P-384 hybrids, FIDO hardware-backed authentication, emerging hybrid signatures, and default preferences versus supported inventories. Maintainer Jim Manico acknowledged the findings in the SSH policy discussion.</p>
+        
+        <ul class="links"><li><a href="https://github.com/OWASP/CheatSheetSeries/issues/3175#issuecomment-7644311839">Technical review, issue #3175</a></li><li><a href="https://github.com/OWASP/CheatSheetSeries/issues/3175#issuecomment-7645184922">Maintainer acknowledgment</a></li></ul>
+      </article><article class="work-item">
+        <h3>Third-party JavaScript security<span class="status merged">Merged</span></h3>
+        <p>Guidance for keeping Subresource Integrity protections when vendors update scripts often: controlled update approval, integrity-hash management, report-only policies, signature-based integrity and rollback-risk limits.</p>
+        
+        <ul class="links"><li><a href="https://github.com/OWASP/CheatSheetSeries/pull/3084">PR #3084</a></li></ul>
+      </article><article class="work-item">
+        <h3>ASVS: forward secrecy classification<span class="status published">Published</span></h3>
+        <p>Proposed separating the security properties of key-establishment constructions from those of their underlying primitives, including ephemeral and static keys and key lifecycle. References NIST SP 800-56A Rev. 3.</p>
+        
+        <ul class="links"><li><a href="https://github.com/OWASP/ASVS/issues/3469#issuecomment-7429861080">Contribution, issue #3469</a></li></ul>
+      </article><article class="work-item">
+        <h3>ASVS: historical signature verification and evidence preservation<span class="status ack">Peer acknowledged</span></h3>
+        <p>A requirement proposal for verifying signatures after algorithm retirement, preserving and renewing trustworthy evidence, and telling key compromise apart from algorithm-wide compromise. References RFC 4998. John B. Joseph acknowledged the gap and recommended a separate requirement proposal.</p>
+        
+        <ul class="links"><li><a href="https://github.com/OWASP/ASVS/issues/3361#issuecomment-7429903086">Requirement proposal, issue #3361</a></li><li><a href="https://github.com/OWASP/ASVS/issues/3361#issuecomment-7431287432">Peer acknowledgment</a></li><li><a href="https://github.com/OWASP/ASVS/issues/3361#issuecomment-7431539658">Follow-up discussion</a></li></ul>
+      </article><article class="work-item">
+        <h3>Agentic-Evidence: schema validation parity<span class="status ack">Peer corroborated</span></h3>
+        <p>A reproducible discrepancy between JSON Schema validation and Pydantic enforcement in regular-expression boundary semantics, with control cases, a minimal reproducer and a negative regression fixture. Another contributor reproduced the same class of discrepancy and added matching fixtures in PR #43. Also proposed positive and negative fixtures for the Gap record schema.</p>
+        
+        <ul class="links"><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/36#issuecomment-7384485611">Finding, issue #36</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/36#issuecomment-7385448554">Peer reproduction</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/38#issuecomment-7383838122">Gap schema proposal, issue #38</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/38#issuecomment-7385778311">Reproducer and regression proposal</a></li></ul>
+      </article><article class="work-item">
+        <h3>Go Secure Coding Practices: post-quantum TLS<span class="status published">Published</span></h3>
+        <p>Version-aware guidance for Go applications that separates toolchain capabilities from module compatibility settings, runtime configuration and the key exchange actually negotiated, and key establishment from peer authentication.</p>
+        
+        <ul class="links"><li><a href="https://github.com/OWASP/Go-SCP/issues/117">Proposal, issue #117</a></li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="band white" id="ietf">
+  <div class="wrap">
+    <h2>IETF</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>Witnessed Integrity Attestations<span class="status published">Author</span></h3>
+        <p>Individual Internet-Draft on independently verifiable integrity evidence and preserving trustworthy verification semantics. It is an individual draft, not an adopted IETF standard.</p>
+        
+        <ul class="links"><li><a href="https://datatracker.ietf.org/doc/draft-kornoelje-wia/">draft-kornoelje-wia on Datatracker</a></li><li><a href="https://mailarchive.ietf.org/arch/msg/scitt/i-PHRp6zgsI-Y7gi8DzTqT4htDI/">Announcement and review request</a></li></ul>
+      </article><article class="work-item">
+        <h3>TMIF: post-quantum agility and cross-working-group review<span class="status ack">Acknowledged, 15 Dec 2026</span></h3>
+        <p>Named in the SCITT TMIF profile -01 acknowledgments, with Kylord Studios, for post-quantum agility, archive re-witnessing and composite signature fixtures (p. 29); its implementation status section also identifies the composite fixtures (p. 25). Named in RATS TMIF -01 for cross-working-group review (p. 36). This recognizes technical contributions, not authorship.</p>
+        
+        <ul class="links"><li><a href="https://datatracker.ietf.org/doc/draft-laurie-scitt-tmif-profile/01/">SCITT TMIF profile -01</a></li><li><a href="https://datatracker.ietf.org/doc/draft-laurie-rats-tmif/01/">RATS TMIF -01</a></li></ul>
+      </article><article class="work-item">
+        <h3>SCITT: verdict record specification review<span class="status ack">Acknowledged in -04</span></h3>
+        <p>Questions on cryptographic binding of rule specifications and on telling verification failures apart from specification-version mismatches. Feedback was incorporated into Section 1.3 of draft-wright-verdict-record-04 and acknowledged in Appendix B.</p>
+        
+        <ul class="links"><li><a href="https://mailarchive.ietf.org/arch/msg/scitt/j5S6uef6jQrxs8yCXDOHX-1BQ7c/">Mailing-list review</a></li><li><a href="https://datatracker.ietf.org/doc/draft-wright-verdict-record/04/">draft-wright-verdict-record-04</a></li></ul>
+      </article><article class="work-item">
+        <h3>SCITT: transparency services and receipt profiles<span class="status published">Published</span></h3>
+        <p>Review of receipt-profile revisions, retrospective receipt generation, CCF implementation semantics, independent log-equivalence verification and synchronous registration timing.</p>
+        
+        <ul class="links"><li><a href="https://mailarchive.ietf.org/arch/msg/scitt/2N_x2dGuFQe0Z6_P4iS3rsVvqxg/">Mailing-list review</a></li></ul>
+      </article><article class="work-item">
+        <h3>Agentproto: MBX-RECEIPT mailbox receipts<span class="status ack">Author acknowledged</span></h3>
+        <p>Independent test-vector verification and specification analysis: SHA-256 digests, Ed25519 signatures, RFC 8785 canonicalization, wire representation, post-crash reconciliation and schema consistency. Draft author Justin Kintzele acknowledged the reproduction and agreed with the concerns raised.</p>
+        
+        <ul class="links"><li><a href="https://mailarchive.ietf.org/arch/msg/agentproto/ESS1trwmLGeCi70EbKadyquL4Us/">Technical review</a></li><li><a href="https://mailarchive.ietf.org/arch/msg/agentproto/7UyIVhTiQWRhijSK7q9rAWHji8U/">Author acknowledgment</a></li><li><a href="https://datatracker.ietf.org/doc/draft-kintzele-agentproto-lora-idempotent-mailbox/">The Internet-Draft</a></li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="band" id="supply-chain">
+  <div class="wrap">
+    <h2>Web standards and supply chain</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>Sigstore: Go toolchain documentation<span class="status merged">Merged, 14 Dec 2026</span></h3>
+        <p>Aligned documented Go version requirements with the go.mod minimum of Go 1.27.0 and clarified the declared minimum versus toolchain selection. A documentation-only change to four files that closed issue #732.</p>
+        
+        <ul class="links"><li><a href="https://github.com/sigstore/sigstore-go/pull/733">sigstore-go PR #733</a></li></ul>
+      </article><article class="work-item">
+        <h3>isitpq.com: Sign in with Google<span class="status merged">Merged</span></h3>
+        <p>A component-level post-quantum assessment that separates hybrid TLS key establishment, classical certificate authentication, RSA-based OpenID Connect ID-token signatures, and advertised versus measured behavior.</p>
+        
+        <ul class="links"><li><a href="https://github.com/thomwiggers/isitpq.com/pull/273">PR #273</a></li><li><a href="https://github.com/thomwiggers/isitpq.com/issues/235">Registry issue #235</a></li></ul>
+      </article><article class="work-item">
+        <h3>Sigstore historical root verification<span class="status published">Published</span></h3>
+        <p>Reproducible checks of all five signatures on Sigstore&rsquo;s first TUF root and nine rotations through v10. Establishes continuity from the selected starting point, not the starting point itself.</p>
+        
+        <ul class="links"><li><a href="https://github.com/sigstore/root-signing/issues/1802#issuecomment-7758563444">Public analysis, root-signing #1802</a></li><li><a href="https://github.com/kylordstudios/sigstore-historical-root-verification/tree/e5a7512e6a641d9489e7d0cc22003373c12da25c">Reproducible checks</a></li></ul>
+      </article><article class="work-item">
+        <h3>WICG: signature-based Subresource Integrity<span class="status published">Published</span></h3>
+        <p>Found an inverted expiration comparison in the specification&rsquo;s Signature and Signature-Input enforcement algorithm, with a proposed correction, implementation evidence and a reproducible test. Classified as a specification-text defect, not a browser bug.</p>
+        
+        <ul class="links"><li><a href="https://github.com/WICG/signature-based-sri/issues/57">Issue #57</a></li></ul>
+      </article><article class="work-item">
+        <h3>Chainguard: Sigstore and Cosign verification compatibility<span class="status published">Published</span></h3>
+        <p>A version-requirement mismatch between Chainguard&rsquo;s air-gapped verification docs and its Sigstore v3 migration guidance, with a narrowly scoped clarification.</p>
+        
+        <ul class="links"><li><a href="https://github.com/chainguard-dev/edu/issues/4661">Issue #4661</a></li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="band white" id="vulnerability">
+  <div class="wrap">
+    <h2>Vulnerability research</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>CVEDeck: OpenSSL vulnerability classification<span class="status review">Draft PR, acceptance pending</span></h3>
+        <p>OpenSSL letter releases were misordered in the per-version vulnerability lookup, producing false negatives. Proposed a product-specific correction in src-tauri/src/versions.rs that keeps ordering for other products. Reported results: 181 frozen fixtures, 45 OpenSSL classifications corrected, no observed cross-product regressions, seven regression tests added and 14 of 14 injected mutations detected. Affected ranges were checked against the OpenSSL CNA record for CVE-2023-0286. Raw NVD CPE encoding and native Cargo tests are unverified, and independent re-execution is outstanding.</p>
+        
+        <ul class="links"><li><a href="https://github.com/HACKER2025998/cvedeck/pull/1">CVEDeck PR #1</a></li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="band" id="assurance">
+  <div class="wrap">
+    <h2>Research assurance</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>AEAS evidence-assurance framework<span class="status published">In use</span></h3>
+        <p>The framework all of this research runs under: primary-source and version-specific evidence, adversarial evaluation, independent verification, traceability with documented limits, human-governed publication decisions and disclosed AI assistance. Its internal controls are kept private.</p>
+        
+        <ul class="links"><li><a href="method.html">How the method works</a></li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band violet" id="competencies">
+  <div class="wrap">
+    <h2>Core competencies</h2>
+    <div class="comp"><div><h3>Post-quantum cryptography</h3><ul class="chips small"><li>ML-KEM and ML-DSA</li><li>Hybrid constructions</li><li>Migration and algorithm agility</li><li>Cryptographic dependency analysis</li><li>Historical signature verification</li><li>Long-term evidence preservation</li><li>TLS and SSH implementation analysis</li><li>Authentication versus confidentiality</li></ul></div><div><h3>Software supply chain</h3><ul class="chips small"><li>Sigstore and Cosign</li><li>Artifact signing and verification</li><li>Transparency services and receipts</li><li>Trust-root distribution</li><li>Subresource Integrity</li><li>Provider-controlled dependencies</li><li>Verification-policy migration</li></ul></div><div><h3>Standards and specifications</h3><ul class="chips small"><li>IETF drafts and RFCs</li><li>NIST and FIPS</li><li>OWASP Cheat Sheets and ASVS</li><li>W3C and WICG</li><li>WebAuthn and COSE</li><li>JWT and JOSE</li><li>JSON Schema and canonicalization</li></ul></div><div><h3>AI assurance</h3><ul class="chips small"><li>AI-assisted research</li><li>Adversarial evaluation</li><li>Evidence traceability</li><li>Specification conformance</li><li>Reproducible verification</li><li>Deterministic test design</li><li>Research scope governance</li></ul></div><div><h3>Environments</h3><ul class="chips small"><li>Python</li><li>Go cryptography</li><li>OpenSSL</li><li>OpenSSH</li><li>Git and GitHub</li><li>Pydantic and JSON Schema</li><li>Cryptographic test vectors</li><li>Browser conformance testing</li></ul></div></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Research philosophy</h2>
+    <p class="lede">Technical confidence must be supported by evidence. Agreement is not a substitute for independent verification, and successful implementation behavior doesn&rsquo;t necessarily establish specification correctness.</p>
+    <p>Evidence before assertion. Rigor before recognition. Integrity before acceptance.</p>
+    <ul class="links" style="margin-top:1.5rem">
+      <li><a href="https://github.com/kylordstudios">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/nicholas-kornoelje-b75883443">LinkedIn</a></li>
+      <li><a href="https://orcid.org/0009-0002-8677-2310">ORCID</a></li>
+      <li><a href="https://x.com/NicholasKTech">X</a></li>
+      <li><a href="mailto:nicholasmichaelcorp@gmail.com">nicholasmichaelcorp@gmail.com</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Kylord Studios is the independent security research of Nicholas M. Kornoelje.</span>
+    <span class="links"><a href="https://github.com/kylordstudios">GitHub</a><a href="https://www.linkedin.com/in/nicholas-kornoelje-b75883443">LinkedIn</a><a href="https://orcid.org/0009-0002-8677-2310">ORCID</a><a href="https://x.com/NicholasKTech">X</a><a href="mailto:nicholasmichaelcorp@gmail.com">Email</a><a href="games/">Kylord Studios games</a></span>
+  </div>
+</footer>
+</body>
+</html>
