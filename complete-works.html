@@ -30,7 +30,9 @@
 <section class="band dark page-band">
   <div class="wrap">
     <h1>Complete works</h1>
-    <p class="lede">Every public contribution, with a link to the record. Statuses are as of 17 December 2026. Organization names identify where the work was contributed and don&rsquo;t imply employment, affiliation or official representation.</p>
+    <p class="lede"><strong>Kylord Studios</strong> &mdash; Technical Standards, Cryptographic Assurance &amp; AI Audit Practice.</p>
+    <p>Independent Verification &middot; Post-Quantum Readiness &middot; Software Supply-Chain Integrity. <strong>The work is the credential.</strong></p>
+    <p>Every public contribution, with a link to the record. Statuses are as of 17 December 2026. Organization names identify where the work was contributed and don&rsquo;t imply employment, affiliation or official representation.</p>
   </div>
 </section>
 
@@ -38,10 +40,20 @@
   <div class="wrap">
     <ul class="tally">
       <li><b>7</b><span>merged pull requests</span></li>
-      <li><b>2</b><span>open pull requests</span></li>
-      <li><b>22</b><span>contribution records</span></li>
+      <li><b>3</b><span>open pull requests</span></li>
+      <li><b>23</b><span>contribution records</span></li>
       <li><b>1</b><span>Internet-Draft</span></li>
     </ul>
+  </div>
+</section>
+
+<section class="band tight" id="governance" aria-labelledby="governance-title">
+  <div class="wrap">
+    <h2 id="governance-title">How this work is governed</h2>
+    <div class="callout">
+      <p>Kylord Studios technical contributions are developed and evaluated under the Kylord Studios AEAS Charter, under the direction of Nicholas Michael Kornoelje. AI-assisted implementation, adversarial review and verification are conducted within that framework. Final technical acceptance and release authorization remain the responsibility of Nicholas Michael Kornoelje.</p>
+      <p>Each entry shows its status as it stands on the public record: merged, published, acknowledged, or submitted and awaiting review. Submitted work is not presented as accepted, results reported in a submission are labelled as reported, and an acknowledgment in someone else&rsquo;s draft is not authorship.</p>
+    </div>
   </div>
 </section>
 
@@ -82,6 +94,12 @@
         
         <ul class="links"><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/36#issuecomment-7384485611">Finding, issue #36</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/36#issuecomment-7385448554">Peer reproduction</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/38#issuecomment-7383838122">Gap schema proposal, issue #38</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/38#issuecomment-7385778311">Reproducer and regression proposal</a></li></ul>
       </article><article class="work-item">
+        <h3>Agentic-Evidence: Gap record schema v0.1.0 (GAP-001)<span class="status review">Submitted, awaiting review</span></h3>
+        <p>The canonical JSON Schema for the Gap record, with validation hardening and adversarial conformance tests, built after a maintainer confirmed the scope of issue #38 and authorized the work. It includes the fix for a trailing-newline <code>rule_id</code> defect that I identified and reproduced, and that the maintainer confirmed. The pull request implements the seven items the maintainer listed; that mapping is my own check, and maintainer review is pending.</p>
+        <p>Reported in the pull request: 123 dedicated Gap tests and 15 deliberate schema mutations, each caught. The project&rsquo;s own CI, run on my fork against the exact commit, passed locked lint, type checking and 375 tests on both Ubuntu and macOS. Fixtures and <code>rule_id</code> cases agree across Python, ajv and ECMAScript regular expressions; ajv 6 implements draft-07, so this is supporting evidence, not 2020-12 conformance in a second engine. The release commit <code>2c52dbb</code> carries a GitHub-verified signature (GitHub web-flow, not a personal key). Submitted 17 December 2026; not merged.</p>
+
+        <ul class="links"><li><a href="https://github.com/OWASP/Agentic-Evidence/pull/81">Pull request #81</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/38">Issue #38</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/38#issuecomment-7787632084">Maintainer authorization</a></li><li><a href="https://github.com/kylordstudios/Agentic-Evidence/actions/runs/50141970750">CI run (Ubuntu and macOS)</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/commit/2c52dbb02339741a48487fbf2d7dde9b0ec6c51b">Signed commit</a></li></ul>
+      </article><article class="work-item">
         <h3>Go Secure Coding Practices: post-quantum TLS<span class="status published">Published</span></h3>
         <p>Version-aware guidance for Go applications that separates toolchain capabilities from module compatibility settings, runtime configuration and the key exchange actually negotiated, and key establishment from peer authentication.</p>
         
@@ -105,8 +123,9 @@
         
         <ul class="links"><li><a href="https://datatracker.ietf.org/doc/draft-laurie-scitt-tmif-profile/01/">SCITT TMIF profile -01</a></li><li><a href="https://datatracker.ietf.org/doc/draft-laurie-rats-tmif/01/">RATS TMIF -01</a></li></ul>
       </article><article class="work-item">
-        <h3>TMIF: witness-set transition checkpoint<span class="status review">Open PR, under review</span></h3>
-        <p>Proposed text for Section 4.2.1 of the SCITT TMIF profile -01 on how a Relying Party changes its witness set or quorum threshold. It adds a checkable cross-epoch overlap condition and defines a transition checkpoint built on the existing signed tree head, with no new wire format. Trust configuration stays with the Relying Party. Offered as a proposed resolution for discussion, related to issue #4; the reference model behind it is not a cryptographic proof or conformance test, and independent review is outstanding.</p>
+        <h3>TMIF: witness-set transition checkpoint<span class="status review">Proposal, awaiting author review</span></h3>
+        <p>Identified an underspecified trust boundary in Section 4.2.1 of the SCITT TMIF profile -01: the draft says who owns witness-set trust configuration, but not who authorizes a transition checkpoint or how a Relying Party validates one (issue #4). The pull request proposes text for Section 4.2.1 on how a Relying Party changes its witness set or quorum threshold. It adds a checkable cross-epoch overlap condition and defines a transition checkpoint built on the existing signed tree head, with no new wire format. Trust configuration stays with the Relying Party. Offered as a proposed resolution for discussion, related to issue #4; the reference model behind it is not a cryptographic proof or conformance test, and independent review is outstanding.</p>
+        <p>Reported in the pull request: an executable reference acceptance model passing 31 of 31 vectors, eight negative-control models, an exhaustive overlap analysis of 194,481 quorum configurations with no reported mismatches, and successful HTML and plain-text rendering with IETF Author Tools. The supporting evidence is available on request and has not been independently reviewed. This is a discussion proposal, not adopted normative text.</p>
         
         <ul class="links"><li><a href="https://github.com/AMathur20/draft-laurie-scitt-tmif-profile/pull/5">Pull request #5</a></li><li><a href="https://github.com/AMathur20/draft-laurie-scitt-tmif-profile/issues/4">Issue #4</a></li></ul>
       </article><article class="work-item">
@@ -166,7 +185,7 @@
     <h2>Vulnerability research</h2>
     <div class="work-list">
       <article class="work-item">
-        <h3>CVEDeck: OpenSSL vulnerability classification<span class="status review">Draft PR, acceptance pending</span></h3>
+        <h3>CVEDeck: OpenSSL vulnerability classification<span class="status review">Open PR, acceptance pending</span></h3>
         <p>OpenSSL letter releases were misordered in the per-version vulnerability lookup, producing false negatives. Proposed a product-specific correction in src-tauri/src/versions.rs that keeps ordering for other products. Reported results: 181 frozen fixtures, 45 OpenSSL classifications corrected, no observed cross-product regressions, seven regression tests added and 14 of 14 injected mutations detected. Affected ranges were checked against the OpenSSL CNA record for CVE-2023-0286. Raw NVD CPE encoding and native Cargo tests are unverified, and independent re-execution is outstanding.</p>
         
         <ul class="links"><li><a href="https://github.com/HACKER2025998/cvedeck/pull/1">CVEDeck PR #1</a></li></ul>
