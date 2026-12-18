@@ -173,6 +173,16 @@
     <h2>Web standards and supply chain</h2>
     <div class="work-list">
       <article class="work-item">
+        <h3>Sigstore cosign-installer: download retries after a stalled connection<span class="status review">Open PR, awaiting review</span></h3>
+        <p>A fix for issue #262. curl&rsquo;s 300-second default connection timeout was longer than the action&rsquo;s 120-second retry window, so a single stalled connection could use up every retry. The pull request adds a 20-second connection timeout to the options shared by all six downloads and corrects the inline comment on retry timing. Tested locally on Linux with curl 8.14.1 against a server that withheld the TLS handshake; GitHub-hosted and Windows runners were not tested. Submitted 18 December 2026; not merged.</p>
+
+        <ul class="links"><li><a href="https://github.com/sigstore/cosign-installer/pull/263">Pull request #263</a></li><li><a href="https://github.com/sigstore/cosign-installer/issues/262">Issue #262</a></li></ul>
+      </article><article class="work-item">
+        <h3>W3C WebAuthn: Credential Properties Extension example<span class="status review">Open PR, awaiting review</span></h3>
+        <p>An editorial correction for issue #2527. The Credential Properties Extension is defined for registration only, but the specification&rsquo;s authentication sample in &sect;1.3.3 requested it. The pull request moves the demonstration to the registration sample in &sect;1.3.1 and changes no normative text. Submitted 18 December 2026; not merged.</p>
+
+        <ul class="links"><li><a href="https://github.com/w3c/webauthn/pull/2528">Pull request #2528</a></li><li><a href="https://github.com/w3c/webauthn/issues/2527">Issue #2527</a></li></ul>
+      </article><article class="work-item">
         <h3>Sigstore: Go toolchain documentation<span class="status merged">Merged, 14 Dec 2026</span></h3>
         <p>Aligned documented Go version requirements with the go.mod minimum of Go 1.27.0 and clarified the declared minimum versus toolchain selection. A documentation-only change to four files that closed issue #732.</p>
         
