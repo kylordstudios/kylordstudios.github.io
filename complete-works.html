@@ -32,7 +32,7 @@
     <h1>Complete works</h1>
     <p class="lede"><strong>Kylord Studios</strong> &mdash; Technical Standards, Cryptographic Assurance &amp; AI Audit Practice.</p>
     <p>Independent Verification &middot; Post-Quantum Readiness &middot; Software Supply-Chain Integrity. <strong>The work is the credential.</strong></p>
-    <p>Every public contribution, with a link to the record. Statuses are as of 17 December 2026. Organization names identify where the work was contributed and don&rsquo;t imply employment, affiliation or official representation.</p>
+    <p>Every public contribution, with a link to the record. Statuses are as of 21 December 2026. Organization names identify where the work was contributed and don&rsquo;t imply employment, affiliation or official representation.</p>
   </div>
 </section>
 
@@ -40,8 +40,8 @@
   <div class="wrap">
     <ul class="tally">
       <li><b>7</b><span>merged pull requests</span></li>
-      <li><b>3</b><span>open pull requests</span></li>
-      <li><b>24</b><span>contribution records</span></li>
+      <li><b>5</b><span>open pull requests</span></li>
+      <li><b>25</b><span>contribution records</span></li>
       <li><b>1</b><span>Internet-Draft</span></li>
     </ul>
   </div>
@@ -115,11 +115,16 @@
         
         <ul class="links"><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/36#issuecomment-7384485611">Finding, issue #36</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/36#issuecomment-7385448554">Peer reproduction</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/38#issuecomment-7383838122">Gap schema proposal, issue #38</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/38#issuecomment-7385778311">Reproducer and regression proposal</a></li></ul>
       </article><article class="work-item">
-        <h3>Agentic-Evidence: Gap record schema v0.1.0 (GAP-001)<span class="status review">Submitted, awaiting review</span></h3>
-        <p>The canonical JSON Schema for the Gap record, with validation hardening and adversarial conformance tests, built after a maintainer confirmed the scope of issue #38 and authorized the work. It includes the fix for a trailing-newline <code>rule_id</code> defect that I identified and reproduced, and that the maintainer confirmed. The pull request implements the seven items the maintainer listed; that mapping is my own check, and maintainer review is pending.</p>
-        <p>Reported in the pull request: 123 dedicated Gap tests and 15 deliberate schema mutations, each caught. The project&rsquo;s own CI, run on my fork against the exact commit, passed locked lint, type checking and 375 tests on both Ubuntu and macOS. Fixtures and <code>rule_id</code> cases agree across Python, ajv and ECMAScript regular expressions; ajv 6 implements draft-07, so this is supporting evidence, not 2020-12 conformance in a second engine. The release commit <code>2c52dbb</code> carries a GitHub-verified signature (GitHub web-flow, not a personal key). Submitted 17 December 2026; not merged.</p>
+        <h3>Agentic-Evidence: Gap record schema v0.1.0 (GAP-001)<span class="status review">Changes submitted, awaiting review</span></h3>
+        <p>The canonical JSON Schema for the Gap record, with validation hardening and adversarial conformance tests, built after a maintainer confirmed the scope of issue #38 and authorized the work. It includes the fix for a trailing-newline <code>rule_id</code> defect that I identified and reproduced, and that the maintainer confirmed. The pull request implements the seven items the maintainer listed; that mapping is my own check.</p>
+        <p>Reviewer-requested changes submitted. Local validation on Ubuntu 24.04 ARM64 (PRoot), CPython 3.12.3, with the project&rsquo;s frozen dependencies: 474 tests passed with no failures or skips; Ruff lint, formatting and Mypy passed; exit code 0. The tested commit <code>3921516</code> matched the published pull request head, and the transcript is retained with a SHA-256 digest. Awaiting upstream CI and further maintainer review.</p>
+        <p>At first submission, the pull request reported: 123 dedicated Gap tests and 15 deliberate schema mutations, each caught. The project&rsquo;s own CI, run on my fork against the exact commit, passed locked lint, type checking and 375 tests on both Ubuntu and macOS. Fixtures and <code>rule_id</code> cases agree across Python, ajv and ECMAScript regular expressions; ajv 6 implements draft-07, so this is supporting evidence, not 2020-12 conformance in a second engine. The release commit <code>2c52dbb</code> carries a GitHub-verified signature (GitHub web-flow, not a personal key). Submitted 17 December 2026; not merged.</p>
 
         <ul class="links"><li><a href="https://github.com/OWASP/Agentic-Evidence/pull/81">Pull request #81</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/38">Issue #38</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/38#issuecomment-7787632084">Maintainer authorization</a></li><li><a href="https://github.com/kylordstudios/Agentic-Evidence/actions/runs/50141970750">CI run (Ubuntu and macOS)</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/commit/2c52dbb02339741a48487fbf2d7dde9b0ec6c51b">Signed commit</a></li></ul>
+      </article><article class="work-item">
+        <h3>Legacy2MCP: COBOL static analysis<span class="status assigned">Assigned, 20 Dec 2026</span></h3>
+        <p>I <a href="https://github.com/OWASP/legacy2mcp/issues/82#issuecomment-7890542721">proposed</a> the design, and the maintainer <a href="https://github.com/OWASP/legacy2mcp/issues/82#issuecomment-7896068507">approved and assigned it</a>. The planned first PR covers fixed-format COBOL, local COPY resolution, CICS, embedded DB2 SQL and VSAM, with offline validation and visible warnings for unsupported constructs. JCL follows in a second PR. Architecture and pre-implementation assurance are in progress; the analyzer is not yet implemented.</p>
+        <ul class="links"><li><a href="https://github.com/OWASP/legacy2mcp/issues/82">Issue #82</a></li><li><a href="https://github.com/OWASP/legacy2mcp/issues/82#issuecomment-7890542721">Technical proposal</a></li><li><a href="https://github.com/OWASP/legacy2mcp/issues/82#issuecomment-7896068507">Maintainer approval</a></li></ul>
       </article><article class="work-item">
         <h3>Go Secure Coding Practices: post-quantum TLS<span class="status published">Published</span></h3>
         <p>Version-aware guidance for Go applications that separates toolchain capabilities from module compatibility settings, runtime configuration and the key exchange actually negotiated, and key establishment from peer authentication.</p>

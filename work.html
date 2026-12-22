@@ -59,6 +59,11 @@
       <li>Drafted 12 review cases for the agentproto <a href="https://www.ietf.org/archive/id/draft-elekula-agentproto-linked-dialog-02.txt">linked-dialog proposal</a>. These are proposed outcomes, not yet submitted, and implementation testing is pending.</li>
       <li>Assigned four OWASP Hunting mapping issues: <a href="https://github.com/OWASP/OWASP-Hunting/issues/375">cache poisoning</a>, <a href="https://github.com/OWASP/OWASP-Hunting/issues/392">log injection</a>, <a href="https://github.com/OWASP/OWASP-Hunting/issues/387">request smuggling</a> and <a href="https://github.com/OWASP/OWASP-Hunting/issues/391">LDAP injection</a>. All four are still open.</li>
     </ul>
+    <h2 style="margin-top:3rem">Current engineering work</h2>
+    <ul class="plain-list">
+      <li><strong>OWASP Legacy2MCP: COBOL static analysis</strong> (<a href="https://github.com/OWASP/legacy2mcp/issues/82">issue #82</a>). I <a href="https://github.com/OWASP/legacy2mcp/issues/82#issuecomment-7890542721">proposed</a> the design, and the maintainer <a href="https://github.com/OWASP/legacy2mcp/issues/82#issuecomment-7896068507">approved and assigned it</a>. The planned first PR covers fixed-format COBOL, local COPY resolution, CICS, embedded DB2 SQL and VSAM, with offline validation and visible warnings for unsupported constructs. JCL follows in a second PR. Architecture and pre-implementation assurance are in progress; the analyzer is not yet implemented.</li>
+      <li><strong>OWASP Agentic-Evidence</strong> (<a href="https://github.com/OWASP/Agentic-Evidence/pull/81">pull request #81</a>). Reviewer-requested changes submitted. Local validation on Ubuntu 24.04 ARM64 (PRoot), CPython 3.12.3, with the project&rsquo;s frozen dependencies: 474 tests passed with no failures or skips; Ruff lint, formatting and Mypy passed; exit code 0. The tested commit <code>3921516</code> matched the published pull request head, and the transcript is retained with a SHA-256 digest. Awaiting upstream CI and further maintainer review.</li>
+    </ul>
   </div>
 </section>
 
