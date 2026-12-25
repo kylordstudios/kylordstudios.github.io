@@ -123,9 +123,11 @@
         <ul class="links"><li><a href="https://github.com/OWASP/Agentic-Evidence/pull/81">Pull request #81</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/38">Issue #38</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/38#issuecomment-7787632084">Maintainer authorization</a></li><li><a href="https://github.com/kylordstudios/Agentic-Evidence/actions/runs/50141970750">CI run (Ubuntu and macOS)</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/commit/2c52dbb02339741a48487fbf2d7dde9b0ec6c51b">Signed commit</a></li></ul>
       </article><article class="work-item">
 
-        <h3>Agentic-Evidence: Gap Pydantic model and schema parity tests (EN-2)<span class="status assigned">Assigned</span></h3>
-        <p>Follow-on implementation of the Gap Pydantic model and schema parity tests. Assigned; implementation not yet merged.</p>
-        <ul class="links"><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/89">Issue #89</a></li></ul>
+        <h3>Agentic-Evidence: Gap Pydantic model and schema parity tests (EN-2)<span class="status review">Open PR, awaiting review</span></h3>
+        <p>Implemented the Gap Pydantic v2 model with strict validation, immutable subject identifiers, structural schema parity, adversarial tests, and serialization round-trip checks. Submitted 25 December 2026. No canonical schema modifications.</p>
+        <p>Local validation with Python 3.12 and frozen dependencies: 113 dedicated Gap model tests and 621 full regression tests passed. Ruff lint, formatting, and Mypy passed. GitHub CI passed on Ubuntu and macOS, including the TruffleHog secret scan.</p>
+        <p>Documented and tested the duplicate-key rejection boundary using the existing strict JSON loader. Schema conformance does not establish evidentiary trust.</p>
+        <ul class="links"><li><a href="https://github.com/OWASP/Agentic-Evidence/pull/128">Pull request #128</a></li><li><a href="https://github.com/OWASP/Agentic-Evidence/issues/89">Issue #89</a></li></ul>
       </article><article class="work-item">
         <h3>Legacy2MCP: COBOL static analysis<span class="status assigned">Assigned, 20 Dec 2026</span></h3>
         <p>I <a href="https://github.com/OWASP/legacy2mcp/issues/82#issuecomment-7890542721">proposed</a> the design, and the maintainer <a href="https://github.com/OWASP/legacy2mcp/issues/82#issuecomment-7896068507">approved and assigned it</a>. The planned first PR covers fixed-format COBOL, local COPY resolution, CICS, embedded DB2 SQL and VSAM, with offline validation and visible warnings for unsupported constructs. JCL follows in a second PR. Architecture and pre-implementation assurance are in progress; the analyzer is not yet implemented.</p>
