@@ -30,9 +30,9 @@
 <section class="band dark">
   <div class="wrap hero">
     <div>
-      <p class="open">Open to full-time security roles</p>
+      <p class="open">Open to full-time cryptographic assurance and security roles</p>
       <h1>Security claims deserve independent verification.</h1>
-      <p class="lede">I&rsquo;m Nicholas Kornoelje, an independent security researcher working on post-quantum migration, cryptographic assurance and software supply chains. I check what software and standards claim against what they actually do, and publish the evidence so anyone can rerun it.</p>
+      <p class="lede">I&rsquo;m Nicholas Kornoelje, an independent security researcher. I test whether cryptographic software and standards do what they say, with a focus on post-quantum migration. I try to break my own findings before I publish them, and I say what I couldn&rsquo;t prove.</p>
       <div class="actions">
         <a class="btn primary" href="case-studies.html">Read the case studies</a>
         <a class="btn ghost" href="mailto:nicholasmichaelcorp@gmail.com">Email me</a>
@@ -53,6 +53,35 @@
   </div>
 </section>
 
+<section class="band white" id="featured">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Start here</h2>
+      <p>Three results, each confirmed by someone other than me.</p>
+    </div>
+    <div class="featured">
+      <article class="work-item">
+        <h3>A receipt could be credited to the wrong company<span class="status published">Advisory published</span></h3>
+        <p>An early Internet-Draft for AI purchase receipts didn&rsquo;t check that the signing key belonged to the issuer named on the receipt. One trusted issuer could sign as another.</p>
+        <p>I reported it privately, and the author fixed it in the next version. I then built my own verifier from the new text to check the fix. The advisory rates the flaw Moderate and credits me with finding it.</p>
+        <ul class="links"><li><a href="https://github.com/johnInarti/fractalai-lab/security/advisories/GHSA-q3jx-5c8x-mwvf">Security advisory</a></li><li><a href="complete-works.html#disclosure">Full details</a></li></ul>
+      </article>
+      <article class="work-item">
+        <h3>A strict format for recording missing evidence<span class="status merged">Merged</span></h3>
+        <p>OWASP&rsquo;s Agentic-Evidence project needed one agreed way to record gaps in evidence. I wrote the schema, with test fixtures and tests designed to break it.</p>
+        <p>It includes a fix for a flaw I found, where an ID with a trailing line break could pass a check it should fail. A maintainer confirmed the flaw and the work is merged.</p>
+        <ul class="links"><li><a href="https://github.com/OWASP/Agentic-Evidence/pull/81">Pull request #81</a></li></ul>
+      </article>
+      <article class="work-item">
+        <h3>Disclosure rules that can actually be checked<span class="status ack">Author agreed</span></h3>
+        <p>A PKI Consortium proposal covers what signature validation services should disclose about the cryptography they can verify. Some of its rules were hard to test as written.</p>
+        <p>I suggested three changes and the author agreed with all of them. The rules are still a proposal. The case study also shows the findings I threw out.</p>
+        <ul class="links"><li><a href="case-studies.html">Case study</a></li><li><a href="https://github.com/pkic/cbom/issues/225#issuecomment-8190266638">My review</a></li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="band teal tight">
   <div class="wrap">
     <ul class="tally">
@@ -68,7 +97,7 @@
 <section class="band">
   <div class="wrap">
     <div class="section-head">
-      <h2>Public work you can check</h2>
+      <h2>All public work</h2>
       <p>Each item links to its source and shows its status as it stands.</p>
     </div>
     <div class="panel">

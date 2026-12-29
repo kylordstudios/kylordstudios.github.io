@@ -183,7 +183,13 @@ blockquote footer { font: 400 .95rem var(--body); color: #C3C7EC; margin-top: .8
 .site-foot a { color: var(--white); }
 .site-foot .links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
 
+.featured { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.featured .work-item { display: flex; flex-direction: column; margin: 0; }
+.featured .work-item .status { display: table; margin: .6rem 0 0; }
+.featured .work-item .links { margin-top: auto; }
+
 @media (max-width: 980px) {
+  .featured { grid-template-columns: 1fr; }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cols.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .case-body .wrap, .case-body.four .wrap { grid-template-columns: 1fr; gap: 1.75rem; }
