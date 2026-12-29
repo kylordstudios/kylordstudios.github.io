@@ -30,7 +30,21 @@
 <section class="band dark page-band">
   <div class="wrap">
     <h1>Case studies</h1>
-    <p class="lede">Three pieces of work, each with the question, what I did and where it stands. Each one also says where the evidence stops, because that matters as much as the finding.</p>
+    <p class="lede">Four pieces of work, each with the question, what I did and where it stands. Each one also says where the evidence stops, because that matters as much as the finding.</p>
+  </div>
+</section>
+<section class="case-head c2">
+  <div class="wrap">
+    <h2>PKI Consortium: testing my own review before posting it</h2>
+    <dl class="case-meta"><div><dt>Area</dt><dd>Cryptographic assurance</dd></div><div><dt>Status</dt><dd>Author agreed, not yet merged</dd></div><div><dt>Sources</dt><dd><a href="https://github.com/pkic/cbom/issues/225">Original proposal</a>, <a href="https://github.com/pkic/cbom/issues/225#issuecomment-8190266638">my review</a>, <a href="https://github.com/pkic/cbom/issues/225#issuecomment-8190534803">author&rsquo;s response</a></dd></div></dl>
+  </div>
+</section>
+<section class="case-body c2 four">
+  <div class="wrap">
+    <div><h3>The question</h3><p>A signature validation service may not be able to verify post-quantum signatures yet. A proposal to the PKI Consortium&rsquo;s CBOM project set out what a service should disclose about that. Could its rules be checked as written?</p></div>
+    <div><h3>What I did</h3><p>I compared the rules with the ETSI standards they cite and the project&rsquo;s own rule files, using AI tools to draft and to challenge the findings. I posted three points: fix a reference case for unsupported algorithms, disclose hybrid signature support, and link each service to the products it runs on.</p></div>
+    <div><h3>What I threw out</h3><p>One finding was wrong: the project had already defined the term I questioned. Another asked for a single result per policy, but other evidence can change that result. Its replacement needed every other check to pass, which is impossible when some depend on the unsupported algorithm. The posted version asks only for the independent checks.</p></div>
+    <div><h3>Where it stands</h3><p>The author agreed with all three points the same day. The plan is to add them to a pull request if nobody objects by 15 January 2027. This was a review of documents: it doesn&rsquo;t show how any validation service behaves.</p></div>
   </div>
 </section>
 <section class="case-head c1">
