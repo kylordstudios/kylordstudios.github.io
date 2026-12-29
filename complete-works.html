@@ -32,7 +32,7 @@
     <h1>Complete works</h1>
     <p class="lede"><strong>Kylord Studios</strong> &mdash; Technical Standards, Cryptographic Assurance &amp; AI Audit Practice.</p>
     <p>Independent Verification &middot; Post-Quantum Readiness &middot; Software Supply-Chain Integrity. <strong>The work is the credential.</strong></p>
-    <p>Every public contribution, with a link to the record. Statuses are as of 21 December 2026. Organization names identify where the work was contributed and don&rsquo;t imply employment, affiliation or official representation.</p>
+    <p>Every public contribution, with a link to the record. Statuses are as of 29 December 2026. Organization names identify where the work was contributed and don&rsquo;t imply employment, affiliation or official representation.</p>
   </div>
 </section>
 
@@ -40,8 +40,8 @@
   <div class="wrap">
     <ul class="tally">
       <li><b>8</b><span>merged pull requests</span></li>
-      <li><b>4</b><span>open pull requests</span></li>
-      <li><b>26</b><span>contribution records</span></li>
+      <li><b>6</b><span>open pull requests</span></li>
+      <li><b>28</b><span>contribution records</span></li>
       <li><b>1</b><span>Internet-Draft</span></li>
     </ul>
   </div>
@@ -185,6 +185,17 @@
     <h2>Web standards and supply chain</h2>
     <div class="work-list">
       <article class="work-item">
+        <h3>PKI Consortium CBOM: signature validation services<span class="status ack">Author agreed, 29 Dec 2026</span></h3>
+        <p>A review of proposed rules for what a signature validation service should disclose about the cryptography it can verify. I suggested three refinements: define the result for an unsupported algorithm against a fixed reference case, state which hybrid signature forms and combinations are supported, and link each service record to the product records it builds on.</p>
+        <p>The proposal&rsquo;s author agreed with all three and plans to include them in a pull request if nobody objects by 15 January 2027. The rules are still a proposal and nothing has been merged. The review covered the specifications and repository documents only; no validator behavior was tested. Prepared with AI assistance, as disclosed in the comment.</p>
+
+        <ul class="links"><li><a href="https://github.com/pkic/cbom/issues/225#issuecomment-8190266638">My review, issue #225</a></li><li><a href="https://github.com/pkic/cbom/issues/225#issuecomment-8190534803">Author&rsquo;s response</a></li></ul>
+      </article><article class="work-item">
+        <h3>NIST ACVP: ML-KEM test type documentation<span class="status review">Open PR, awaiting review</span></h3>
+        <p>Two editorial corrections to the ML-KEM test type documentation, including the FIPS 203 implicit-rejection reference, which should point to Algorithm 18 (<code>ML-KEM.Decaps_internal</code>) rather than Algorithm 17. Submitted 26 December 2026; not merged.</p>
+
+        <ul class="links"><li><a href="https://github.com/usnistgov/ACVP/pull/1660">Pull request #1660</a></li></ul>
+      </article><article class="work-item">
         <h3>Sigstore cosign-installer: download retries after a stalled connection<span class="status review">Open PR, awaiting review</span></h3>
         <p>A fix for issue #262. curl&rsquo;s 300-second default connection timeout was longer than the action&rsquo;s 120-second retry window, so a single stalled connection could use up every retry. The pull request adds a 20-second connection timeout to the options shared by all six downloads and corrects the inline comment on retry timing. Tested locally on Linux with curl 8.14.1 against a server that withheld the TLS handshake; GitHub-hosted and Windows runners were not tested. Submitted 18 December 2026; not merged.</p>
 
